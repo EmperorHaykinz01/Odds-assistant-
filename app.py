@@ -14,10 +14,9 @@ HF_TOKEN = os.environ.get("GROQ_API_KEY", "") or os.environ.get("HF_TOKEN", "")
 
 MODELS = [m for m in [
     os.environ.get("MODEL_ID", ""),
-    "meta-llama/Llama-3.1-8B-Instruct:fastest",
-    "Qwen/Qwen2.5-72B-Instruct:fastest",
-    "meta-llama/Llama-3.3-70B-Instruct:fastest",
-    "openai/gpt-oss-20b:fastest",
+    "llama-3.3-70b-versatile",
+    "llama-3.1-8b-instant",
+    "openai/gpt-oss-20b",
 ] if m]
 
 
