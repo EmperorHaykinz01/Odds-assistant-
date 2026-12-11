@@ -14,10 +14,12 @@ HF_TOKEN = os.environ.get("HF_TOKEN", "")
 
 MODELS = [m for m in [
     os.environ.get("MODEL_ID", ""),
-    "Qwen/Qwen2.5-72B-Instruct",
-    "meta-llama/Llama-3.3-70B-Instruct",
-    "Qwen/Qwen2.5-7B-Instruct",
+    "meta-llama/Llama-3.1-8B-Instruct:fastest",
+    "Qwen/Qwen2.5-72B-Instruct:fastest",
+    "meta-llama/Llama-3.3-70B-Instruct:fastest",
+    "openai/gpt-oss-20b:fastest",
 ] if m]
+
 
 # API-Football league id -> (name, football-data.org code or None)
 LEAGUES = {
