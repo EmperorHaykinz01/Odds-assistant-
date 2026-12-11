@@ -10,7 +10,7 @@ import requests
 
 AF_KEY = os.environ.get("API_FOOTBALL_KEY", "")
 FD_KEY = os.environ.get("FOOTBALL_DATA_KEY", "")
-HF_TOKEN = os.environ.get("HF_TOKEN", "")
+HF_TOKEN = os.environ.get("GROQ_API_KEY", "") or os.environ.get("HF_TOKEN", "")
 
 MODELS = [m for m in [
     os.environ.get("MODEL_ID", ""),
