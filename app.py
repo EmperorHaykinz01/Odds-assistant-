@@ -96,9 +96,8 @@ def llm(messages, max_tokens=1300):
                 headers={"Authorization": f"Bearer {HF_TOKEN}"},
                 json={"model": m, "messages": messages, "max_tokens": max_tokens, "temperature": 0.3},
                 timeout=90)
-                headers={"Authorization": f"Bearer {HF_TOKEN}"},
-                json={"model": m, "messages": messages, "max_tokens": max_tokens, "temperature": 0.3},
-                timeout=90)
+                
+                
             if r.status_code == 200:
                 return r.json()["choices"][0]["message"]["content"]
             last = f"{m}: HTTP {r.status_code} {r.text[:160]}"
