@@ -92,7 +92,10 @@ def llm(messages, max_tokens=1300):
     for m in MODELS:
         try:
             r = requests.post(
-                "https://router.huggingface.co/v1/chat/completions",
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {HF_TOKEN}"},
+                json={"model": m, "messages": messages, "max_tokens": max_tokens, "temperature": 0.3},
+                timeout=90)
                 headers={"Authorization": f"Bearer {HF_TOKEN}"},
                 json={"model": m, "messages": messages, "max_tokens": max_tokens, "temperature": 0.3},
                 timeout=90)
